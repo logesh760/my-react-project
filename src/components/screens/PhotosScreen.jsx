@@ -13,8 +13,8 @@ export default function PhotosScreen({ onNext }) {
   const swiperRef = useRef(null)
 
   const photos = [
-    "/images/1.jpeg",
-    "/images/2.jpeg",
+    "/images/1.jpeg.png",
+    "/images/2.png",
     "/images/3.jpeg",
     "/images/4.jpeg",
   ]
